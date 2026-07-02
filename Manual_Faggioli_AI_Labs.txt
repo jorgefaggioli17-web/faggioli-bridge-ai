@@ -1,0 +1,14 @@
+MANUAL DEL COLABORADOR Y POLÍTICAS - LIZARDO FAGGIOLI AI LABS
+Versión 1.0 - Actualizada en Julio de 2026
+1. INTRODUCCIÓN Y CULTURA
+Lizardo Faggioli AI Labs es una firma de innovación especializada en el desarrollo de agentes cognitivos. Nuestra misión es democratizar la automatización inteligente. Valores: Excelencia técnica, transparencia radical y agilidad operativa.
+2. JORNADA DE TRABAJO Y SOPORTE BILINGÜE
+Modelo de Operación: Esquema híbrido con enfoque en resultados.
+Soporte Bilingüe: Todo colaborador debe tener la capacidad de resolver consultas técnicas tanto en español como en inglés técnico corporativo.
+Faggioli Bridge AI: Es el agente oficial de asistencia. Los colaboradores deben interactuar con el bot para consultas de políticas antes de escalar cualquier duda al equipo de supervisión.
+3. PROTOCOLO DE INCIDENTES Y COMUNICACIÓN
+Cualquier falla en los modelos de IA o flujos de n8n debe reportarse inmediatamente a través del canal oficial de Telegram conectado al bot.
+Prioridad: Alta para errores que afecten la experiencia del cliente final.
+4. USO DE HERRAMIENTAS
+Se requiere estricto cumplimiento en el versionado de código en GitHub.
+El uso de IA para generación de código está permitido, siempre que el colaborador valide la integridad y seguridad del mismo.
